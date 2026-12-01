@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 import styles from "./page.module.css";
-import NavBar from "../../pages/navigationbar";
-import Aboutme from "../../pages/aboutme";
-import Projects from "../../pages/projects";
-import Skills from "../../pages/skills";
-import Contact from "../../pages/contact";
+import NavBar from "../pages/navigationbar";
+import Aboutme from "../pages/aboutme";
+import Projects from "../pages/projects";
+import Skills from "../pages/skills";
+import Contact from "../pages/contact";
 import React from "react";
 
 

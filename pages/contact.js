@@ -7,23 +7,23 @@ import NavBar from "./navigationbar";
 function Contact({ showNav = true }){
     const items = [
         { 
-            image: "https://i.imgur.com/H6s5s3m.png", 
+            image: "/assets/linkedin.png", 
             title: 'LinkedIn',
             href: 'https://www.linkedin.com/in/angelargd8/'
         },
         { 
-            image: 'https://i.imgur.com/6WpjMPa.png', 
+            image: '/assets/github.png', 
             title: 'Github', 
             href: 'https://github.com/angelargd8/' 
         },
         
         { 
-            image: 'https://i.imgur.com/CTFNCIO.png', 
+            image: '/assets/gmail.png', 
             title: 'gmail',
             href: 'mailto:angelargd8@gmail.com'
         },
         { 
-            image: 'https://i.imgur.com/TsNKcWJ.png', 
+            image: '/assets/instagram.png', 
             title: 'instagram',
             href: 'https://www.instagram.com/angelargd8/'
         },

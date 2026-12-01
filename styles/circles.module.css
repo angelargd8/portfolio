@@ -22,16 +22,15 @@
     animation: rotate 2s ease-in-out, filter 0.5s ease-in-out;
 }
 
-.Image{
-    width: 50%; 
+.ImageContainer{
+    width: 50%;
     height: 50%;
+}
+.Image{
+    display: block;
+    width: 100%;
+    height: 100%;
     object-fit: contain;
-    display: flex;
-    background-position: center;
-    justify-content: center;
-    align-items: center;
-    position: absolute;
-    transform: translate(-50%, -50%);
 }
 
 .a:hover{

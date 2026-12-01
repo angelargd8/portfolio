@@ -7,6 +7,14 @@ import React from "react";
 function Projects({ showNav = true }){
     const items = [
         { 
+            image: "", 
+            title: 'PUNKO VR',
+            href: 'https://www.youtube.com/embed/PQgJ5e4sSRQ?si=lO2cAWFt1RMnxYHF',
+            // link: \\'https://github.com/angelargd8/PG',
+            link: 'https://angelargd8.itch.io/punkovr',
+            description: 'PUNKO VR is an interactive virtual reality music experience developed in Unity for Meta Quest devices, featuring the song PUNKO by Los Skeepers. The project implements a music sequencer based on Event-Driven Architecture (EDA) to synchronize scene transitions, gameplay interactions, and audiovisual elements with the soundtrack. It combines immersive environments and interactive minigames to offer an innovative way for audiences to experience music and connect with artists.'
+        },
+        { 
             image: "/assets/deep.gif", 
             title: 'Emoji detection XR',
             href: '/assets/deep.gif',

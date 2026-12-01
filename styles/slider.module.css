@@ -29,6 +29,7 @@
 .Image{
     width: 90px;
     height: 90px;
+    object-fit: contain;
     background-size: cover;
     background-position: center;
     animation: rotate 1s ease-in-out;
