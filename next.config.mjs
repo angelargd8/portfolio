@@ -1,6 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  ...(process.env.SITES_STATIC_EXPORT === "1" ? { output: "export" } : {}),
   images: {
+    unoptimized: process.env.SITES_STATIC_EXPORT === "1",
     remotePatterns: [
       {
         protocol: "https",
