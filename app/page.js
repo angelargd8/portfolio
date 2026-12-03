@@ -89,7 +89,7 @@ export default function Home() {
         <section className="hero" aria-labelledby="name">
           <h1 id="name"><span>Angela</span>{" "}<span>García</span></h1>
           <Portrait alt={t.portrait} />
-          <div className="heroLeft"><div className="shortRule" /><p className="micro">Universidad del Valle<br />de Guatemala</p></div>
+          {/* <div className="heroLeft"><div className="shortRule" /><p className="micro">Universidad del Valle<br />de Guatemala</p></div> */}
           <div className="heroRight"><p>Software,<br /><em>{t.discipline}</em></p><a className="textLink" href="#projects">{t.explore}</a></div>
         </section>
         <section className="highlights" aria-label={t.featured}>
