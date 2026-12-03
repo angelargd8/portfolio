@@ -1,8 +1,8 @@
-import styles from "../styles/slider.module.css";
+﻿import styles from "../styles/slider.module.css";
 import React from 'react';
 import Image from 'next/image';
 
-function Slider({ items }){
+function Slider({ items = [] }){
     return(
         <>        
         <div className={styles.Slider}>

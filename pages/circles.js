@@ -1,8 +1,8 @@
-import styles from "../styles/circles.module.css";
+﻿import styles from "../styles/circles.module.css";
 import React from 'react';
 import Image from 'next/image';
 
-function Circles({ items }){
+function Circles({ items = [] }){
     
     const backgroundColors= ['#0175b7','#7c2fa0','#d2473d','#e83d59',]
 
