@@ -13,7 +13,7 @@ export const projects = [
   },
   {
     title: "Emoji detection XR",
-    categories: ["xr"],
+    categories: ["xr", "AI"],
     art: "emoji",
     image: "/assets/deep.gif",
     link: "https://github.com/angelargd8/DL-project",
@@ -114,7 +114,7 @@ export const projects = [
   },
   {
     title: "Remote Server MCPs Chatbot",
-    categories: ["software"],
+    categories: ["software", "AI"],
     video: "c710uRN_phY",
     link: "https://github.com/angelargd8/proyecto1-redes",
     medium: { es: "Redes y herramientas", en: "Networking and tools" },
@@ -155,22 +155,23 @@ export const projects = [
       en: "A game built entirely with HTML.",
     },
   },
-  {
-    title: "Old portfolio",
-    categories: ["web"],
-    image: "/assets/5.png",
-    link: "https://portafolio-web-two-amber.vercel.app/",
-    medium: { es: "Diseño web", en: "Web design" },
-    story: {
-      es: "Mi primer portafolio, desarrollado para la clase de programación web.",
-      en: "My first portfolio, developed for my web programming class.",
-    },
-  },
+  // {
+  //   title: "Old portfolio",
+  //   categories: ["web"],
+  //   image: "/assets/5.png",
+  //   link: "https://portafolio-web-two-amber.vercel.app/",
+  //   medium: { es: "Diseño web", en: "Web design" },
+  //   story: {
+  //     es: "Mi primer portafolio, desarrollado para la clase de programación web.",
+  //     en: "My first portfolio, developed for my web programming class.",
+  //   },
+  // },
 ];
 
 export const skills = [
   ["backend", ["Python","Java","Node.js","Express","C"]],
   ["frontend", ["JavaScript","CSS","HTML","Vite","React","Next.js","Kotlin"]],
-  ["databases", ["PostgreSQL","MySQL","Oracle","phpMyAdmin","MariaDB"]],
-  ["games", ["Unity","C#","Lua"]],
+  ["databases", ["PostgreSQL","MySQL","Oracle", "MariaDB"]],
+  ["games", ["Unity","C#","Lua", "Blender"]],
+  ["AI and data science", ["Python", "Pandas", "NumPy", "TensorFlow", "PyTorch", "ONNX", "Sentis", "OpenCV", "Hugging Face"]],
 ];

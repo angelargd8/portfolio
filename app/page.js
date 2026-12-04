@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Portrait from "./Portrait";
+import OutsideCode from "./OutsideCode";
 import { projects, skills } from "./work";
 
 import { copy } from "./copy";
@@ -114,7 +115,7 @@ export default function Home() {
         <section className="profile section" id="aboutme" aria-labelledby="about-title">
           <div><h2 id="about-title">{t.sections.aboutme}</h2><span className="micro">Angela García · UVG</span></div>
           <div className="biography"><p>{t.bio}</p>
-            <details><summary>{t.offscreen}</summary><p>{t.interests}</p></details>
+            <OutsideCode language={language} t={t} />
           </div>
         </section>
         <section className="toolkit section" id="skills" aria-labelledby="skills-title">

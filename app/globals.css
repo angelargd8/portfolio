@@ -79,7 +79,7 @@ details{border-bottom:1px solid #999}
 summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;font-size:1.25rem}
 summary::-webkit-details-marker{display:none}
 summary:after{content:'+';font:400 1.6rem/1 Arial}
-details[open]>summary:after{content:'âˆ’'}
+details[open]>summary:after{content:'\2212'}
 details p{padding:0 2rem 1.2rem 0;line-height:1.6;font-size:1.05rem}
 .biography details{margin-top:2rem;border-top:1px solid #999}
 .toolkit details:first-child{border-top:1px solid #999}
@@ -127,3 +127,20 @@ body:has(dialog[open]){overflow:hidden}
 .projectTags span{border:1px solid #888;border-radius:1rem;padding:.1rem .5rem;font-size:.76rem}
 @media(max-width:660px){.menuWrap{gap:.75rem}}
 @media(max-width:520px){.mast{gap:.8rem}.topLinks a:last-child{display:none}}
+
+
+.biography{min-width:0}
+.outsideCode h3{margin:0 0 .8rem;font-size:1.25rem;font-weight:600}
+.photoTrack{position:relative;display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin}
+.photoTrack:focus-visible{outline:2px dashed currentColor;outline-offset:3px}
+.photoCard{flex:0 0 100%;margin:0;background:#141414;border-radius:5px;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always}
+.photoCard img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.photoControls{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.5rem}
+.photoControls button{min-height:44px;text-decoration:underline;text-underline-offset:.25em}
+.photoControls button:disabled{opacity:.45;cursor:default;text-decoration:none}
+.photoControls span{font-variant-numeric:tabular-nums;font-size:.875rem}
+.publication{margin-top:1.5rem;border-top:1px solid #aaa;padding:1.35rem 0 .75rem}
+.publication a{display:inline-block;padding:.3rem 0;font:normal clamp(1.5rem,2.4vw,2.3rem)/1.15 Georgia,serif;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
+.publication small{display:inline-block;vertical-align:middle;font:600 .75rem/1 Arial,sans-serif;letter-spacing:.08em}
+.outsideCode .publication p{margin-top:.5rem;font-size:.9375rem;padding:0 0 .5rem}
+@media(prefers-reduced-motion:no-preference){.photoTrack{scroll-behavior:smooth}}
