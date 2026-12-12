@@ -123,7 +123,7 @@ export default function Home() {
           <div>{skills.map(([group, items]) => <details key={group}><summary>{t.skillGroups[group]}</summary><p>{items.join(" · ")}</p></details>)}</div>
         </section>
         <footer id="contact" className="section"><span className="micro">{t.sections.contact}</span><h2>{t.talk}</h2><a className="email" href="mailto:angelargd8@gmail.com">angelargd8@gmail.com</a>
-          <div className="footerNav"><nav aria-label={t.social}>{[["GitHub","https://github.com/angelargd8/"],["LinkedIn","https://www.linkedin.com/in/angelargd8/"],["Instagram","https://www.instagram.com/angelargd8/"]].map(([name, url]) => <a key={name} href={url} target="_blank" rel="noreferrer">{name}</a>)}</nav><a href="#home">{t.back}</a></div>
+          <div className="footerNav"><nav aria-label={t.social}>{[["GitHub","https://github.com/angelargd8/"],["LinkedIn","https://www.linkedin.com/in/angelargd8/"],["Itch.io","https://angelargd8.itch.io/"]].map(([name, url]) => <a key={name} href={url} target="_blank" rel="noreferrer">{name}</a>)}</nav><a href="#home">{t.back}</a></div>
         </footer>
       </main>
       <dialog ref={dialog} onClose={() => { setPlay(false); setSelected(null); }} onClick={e => { if (e.target === dialog.current) dialog.current.close(); }} aria-labelledby="project-name">
