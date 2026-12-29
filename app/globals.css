@@ -119,10 +119,31 @@ body:has(dialog[open]){overflow:hidden}
   .profile,.toolkit{grid-template-columns:1fr;gap:2rem}.footerNav nav{gap:1rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
-.languageSwitch{display:flex;border:1px solid var(--ink);border-radius:2rem;padding:2px;align-items:center}
-.languageSwitch button{min-width:36px;min-height:32px;border-radius:2rem;font-size:.8rem;font-weight:600;letter-spacing:.06em}
+.languageSwitch{
+  display:flex;
+  align-items:center;
+  gap:4px;
+  transform:skewX(-14deg);
+}
+.languageSwitch::before{
+  content:"";
+  width:1px;
+  height:22px;
+  background:var(--ink);
+  order:1;
+}
+.languageSwitch button{
+  min-width:36px;
+  min-height:32px;
+  border-radius:0;
+  font-size:.8rem;
+  font-weight:600;
+  letter-spacing:.06em;
+}
+.languageSwitch button:last-child{order:2}
+.languageSwitch button span{display:inline-block;transform:skewX(14deg)}
 .languageSwitch button[aria-pressed=true]{background:var(--ink);color:white}
-.languageSwitch button:focus-visible{outline-offset:1px}
+.languageSwitch button:focus-visible{outline-color:var(--ink);outline-offset:2px}
 .projectTags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.35rem}
 .projectTags span{border:1px solid #888;border-radius:1rem;padding:.1rem .5rem;font-size:.76rem}
 @media(max-width:660px){.menuWrap{gap:.75rem}}
