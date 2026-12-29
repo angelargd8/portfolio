@@ -75,7 +75,7 @@ export default function Home() {
             {Object.entries({ es: "Español", en: "English" }).map(([code, name]) => (
               <button key={code} type="button" lang={code} aria-label={name} title={name}
                 aria-pressed={language === code} onClick={() => chooseLanguage(code)}>
-                {code.toUpperCase()}
+                <span>{code.toUpperCase()}</span>
               </button>
             ))}
           </div>
